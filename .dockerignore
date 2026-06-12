@@ -1,0 +1,14 @@
+.git
+.gitignore
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
+tools/
+exchange-versions.json.bak
+example-scan.png
+README.md
+LICENSE
+Dockerfile
+.dockerignore
